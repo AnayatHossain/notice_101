@@ -1,0 +1,137 @@
+{
+  "server_time": "2026-12-09T21:00:00+06:00",
+  "notices": [
+    {
+      "id": "n_001",
+      "category": "classes",
+      "title_en": "Class rescheduled",
+      "title_bn": "ক্লাসের সময় পরিবর্তন",
+      "body_en": "Tomorrow's Math class moves from 4 PM to 5 PM.",
+      "body_bn": "আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে।",
+      "published_at": "2026-12-09T19:00:00+06:00",
+      "is_read": false,
+      "link": null
+    },
+    {
+      "id": "n_003",
+      "category": "exams",
+      "title_en": "Exam reminder",
+      "title_bn": "পরীক্ষার অনুস্মারক",
+      "body_en": "Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early.",
+      "body_bn": "মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। ১০ মিনিট আগে প্রস্তুত থাকুন।",
+      "published_at": "2026-12-09T16:00:01+06:00",
+      "is_read": false,
+      "link": "https://10minuteschool.com/exams/model-test-2"
+    },
+    {
+      "id": "n_006",
+      "category": "exams",
+      "title_en": "Exam routine published",
+      "title_bn": "পরীক্ষার রুটিন প্রকাশিত হয়েছে",
+      "body_en": "The final term exam routine for Batch 2026 is now available. Check your subject dates and room assignments.",
+      "body_bn": "ব্যাচ ২০২৬-এর চূড়ান্ত পরীক্ষার রুটিন প্রকাশিত হয়েছে। আপনার বিষয়ের তারিখ ও কক্ষ নম্বর দেখে নিন।",
+      "published_at": "2026-12-09T18:45:00+06:00",
+      "is_read": false,
+      "link": "https://10minuteschool.com/routine/batch-2026.pdf"
+    },
+    {
+      "id": "n_007",
+      "category": "classes",
+      "title_en": "Physics doubt-solving session",
+      "title_bn": "পদার্থবিজ্ঞান ডাউট-সলভিং সেশন",
+      "body_en": "Join our special live Q&A tonight at 8:30 PM covering Kinematics and Newton's Laws.",
+      "body_bn": "আজ রাত ৮:৩০টায় গতিবিদ্যা ও নিউটনের সূত্র নিয়ে বিশেষ লাইভ প্রশ্নোত্তর পর্বে যোগ দিন।",
+      "published_at": "2026-12-09T14:30:00+06:00",
+      "is_read": false,
+      "link": "https://10minuteschool.com/live/physics-qa"
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে",
+      "body_en": "Yesterday's English class recording is now available.",
+      "body_bn": "গতকালের ইংরেজি ক্লাসের রেকর্ডিং এখন পাওয়া যাচ্ছে।",
+      "published_at": "2026-12-08T19:00:00+06:00",
+      "is_read": true,
+      "link": "https://10minuteschool.com/classes/english-rec-12"
+    },
+    {
+      "id": "n_008",
+      "category": "exams",
+      "title_en": "Weekly quiz results out",
+      "title_bn": "সাপ্তাহিক কুইজের ফলাফল প্রকাশিত",
+      "body_en": "Scores and detailed answer explanations for Chemistry Quiz 4 are now live on your dashboard.",
+      "body_bn": "রসায়ন কুইজ ৪-এর নম্বর ও বিস্তারিত সমাধান এখন আপনার ড্যাশবোর্ডে দেখা যাচ্ছে।",
+      "published_at": "2026-12-08T15:20:00+06:00",
+      "is_read": false,
+      "link": null
+    },
+    {
+      "id": "n_002",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির বিজ্ঞপ্তি",
+      "body_en": "Classes will be off on Monday for the national holiday.",
+      "body_bn": "জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে।",
+      "published_at": "2026-12-07T11:59:59+06:00",
+      "is_read": true,
+      "link": null
+    },
+    {
+      "id": "n_004",
+      "category": "general",
+      "title_en": "App update available",
+      "title_bn": "অ্যাপের নতুন সংস্করণ এসেছে",
+      "body_en": "Update the app to get the latest fixes and features.",
+      "body_bn": "সর্বশেষ ফিক্স ও ফিচার পেতে অ্যাপ আপডেট করুন।",
+      "published_at": "2026-12-07T17:30:00+06:00",
+      "is_read": true,
+      "link": null
+    },
+    {
+      "id": "n_009",
+      "category": "classes",
+      "title_en": "Biology lecture notes uploaded",
+      "title_bn": "জীববিজ্ঞান লেকচার নোট আপলোড করা হয়েছে",
+      "body_en": "Chapter 5 annotated slides and practice worksheet are ready to download.",
+      "body_bn": "অধ্যায় ৫-এর স্লাইড এবং অনুশীলন ওয়ার্কশিট ডাউনলোডের জন্য প্রস্তুত।",
+      "published_at": "2026-12-06T16:10:00+06:00",
+      "is_read": true,
+      "link": "https://10minuteschool.com/notes/bio-ch5.pdf"
+    },
+    {
+      "id": "n_010",
+      "category": "general",
+      "title_en": "Scholarship registration open",
+      "title_bn": "বৃত্তির নিবন্ধন শুরু হয়েছে",
+      "body_en": "Applications for the Winter Merit Scholarship close on December 20. Submit your academic transcript online.",
+      "body_bn": "শীতকালীন মেধা বৃত্তির আবেদন ২০ ডিসেম্বর শেষ হবে। অনলাইনে আপনার নম্বরপত্র জমা দিন।",
+      "published_at": "2026-12-05T10:00:00+06:00",
+      "is_read": false,
+      "link": "https://10minuteschool.com/scholarship"
+    },
+    {
+      "id": "n_011",
+      "category": "exams",
+      "title_en": "Practical exam guidelines",
+      "title_bn": "ব্যবহারিক পরীক্ষার নির্দেশিকা",
+      "body_en": "Remember to bring your signed lab notebook and student ID card for next week's practical assessment.",
+      "body_bn": "আগামী সপ্তাহের ব্যবহারিক পরীক্ষার জন্য স্বাক্ষরিত ল্যাব খাতা ও স্টুডেন্ট আইডি কার্ড সাথে আনুন।",
+      "published_at": "2026-12-04T13:15:00+06:00",
+      "is_read": true,
+      "link": null
+    },
+    {
+      "id": "n_012",
+      "category": "general",
+      "title_en": "Scheduled maintenance window",
+      "title_bn": "নির্ধারিত রক্ষণাবেক্ষণ সময়সূচি",
+      "body_en": "Video streaming may pause briefly between 2:00 AM and 3:00 AM on Friday for server upgrades.",
+      "body_bn": "সার্ভার আপগ্রেডের জন্য শুক্রবার রাত ২টা থেকে ৩টা পর্যন্ত ভিডিও স্ট্রিমিং সাময়িকভাবে বন্ধ থাকতে পারে।",
+      "published_at": "2026-12-03T09:30:00+06:00",
+      "is_read": true,
+      "link": null
+    }
+  ]
+}
